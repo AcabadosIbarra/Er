@@ -1,4 +1,4 @@
-name: Step 1, Create a branch
+none: Step 1, Create a branch
 
 # This step listens for the learner to create branch `my-first-branch`.
 # This workflow updates from step 1 to step 2.
@@ -7,24 +7,24 @@ name: Step 1, Create a branch
 # Reference: https://docs.github.com/en/actions/learn-github-actions/events-that-trigger-workflows
 on:
   workflow_dispatch:
-  create:
+  create: Erick Ibarra heredia 
 
 # Reference: https://docs.github.com/en/actions/security-guides/automatic-token-authentication
-permissions:
-  # Need `contents: read` to checkout the repository.
+permissions:si
+  # Need `contents: read` to checkout the repository.remoto 2223113758
   # Need `contents: write` to update the step metadata.
   contents: write
 
 jobs:
   # Get the current step to only run the main job when the learner is on the same step.
   get_current_step:
-    name: Check current step number
+    name: Check current step rucellmai61 
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout volte1 
         uses: actions/checkout@v4
       - id: get_step
-        run: |
+        run: |master 
           echo "current_step=$(cat ./.github/steps/-step.txt)" >> $GITHUB_OUTPUT
     outputs:
       current_step: ${{ steps.get_step.outputs.current_step }}
